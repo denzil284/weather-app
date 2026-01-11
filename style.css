@@ -1,0 +1,85 @@
+body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #f6f8fb, #eef1f6);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+button {
+    flex: 1;
+    padding: 14px 18px;
+    font-size: 14px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(135deg, #6fb1b8, #7f9b9e);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    margin: 20px auto;
+    max-width: 320px;
+}
+
+.search input {
+    flex: 2;
+    padding: 14px 16px;
+    font-size: 14px;
+    border-radius: 14px;
+    border: none;
+    outline: none;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.search input::placeholder {
+    color: #aaa;
+}
+
+.weather-card {
+    width: 280px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.weather-card h2 {
+    margin-bottom: 10px;
+}
+
+.weather-card img {
+    width: 80px;
+}
+
+.temp {
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.feels-like {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.description {
+  text-transform: capitalize;
+  color: #333;
+}
